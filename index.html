@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Website Preview</title>
+      <script src="https://cdn.tailwindcss.com"></script>
+      <style>
+        body { font-family: 'Inter', sans-serif; margin: 0; padding: 0; }
+        .full-preview-container > div:not(:last-child) { margin-bottom: 0rem; }
+      </style>
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+  <div class="full-preview-container">
+    <div class="bg-gradient-to-r from-purple-500 to-pink-500 min-h-screen flex items-center justify-center" data-element-id="el-1">
+    <div class="bg-white p-8 rounded-lg shadow-lg max-w-md w-full md:max-w-2xl md:flex" data-element-id="el-2">
+        <div class="hidden md:block md:w-1/2 pr-8" data-element-id="el-3">
+            <img src="https://images.unsplash.com/photo-1496917756835-20cb06e75b4e?ixlib=rb-1.2.1&amp;ixid=eyJhcHBfaWQiOjEyMDd9&amp;auto=format&amp;fit=crop&amp;w=1908&amp;q=80" alt="Logo" class="w-full h-full object-cover rounded-lg" data-element-id="el-4">
+        </div>
+        <div class="md:w-1/2" data-element-id="el-5">
+            <div class="flex justify-center mb-6" data-element-id="el-6">
+                <button id="loginBtn" class="px-4 py-2 font-semibold text-sm bg-purple-600 text-white rounded-l-lg shadow-sm hover:bg-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-opacity-50 transition duration-300" data-element-id="el-7">Login</button>
+                <button id="registerBtn" class="px-4 py-2 font-semibold text-sm bg-pink-600 text-white rounded-r-lg shadow-sm hover:bg-pink-500 focus:outline-none focus:ring-2 focus:ring-pink-500 focus:ring-opacity-50 transition duration-300" data-element-id="el-8">Register</button>
+            </div>
+            <form id="loginForm" class="space-y-4" data-element-id="el-9">
+                <div data-element-id="el-10">
+                    <label for="loginEmail" class="block text-sm font-medium text-gray-700" data-element-id="el-11">Email</label>
+                    <input type="email" id="loginEmail" name="email" required="" autofocus="" class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md text-sm shadow-sm placeholder-gray-400 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500" placeholder="you@example.com" data-element-id="el-12">
+                </div>
+                <div data-element-id="el-13">
+                    <label for="loginPassword" class="block text-sm font-medium text-gray-700" data-element-id="el-14">Password</label>
+                    <div class="relative" data-element-id="el-15">
+                        <input type="password" id="loginPassword" name="password" required="" minlength="8" class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md text-sm shadow-sm placeholder-gray-400 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500" placeholder="********" data-element-id="el-16">
+                        <button type="button" class="absolute inset-y-0 right-0 pr-3 flex items-center text-sm leading-5" onclick="togglePasswordVisibility('loginPassword', 'loginPasswordToggle')" data-element-id="el-17">
+                            <i id="loginPasswordToggle" class="fas fa-eye text-gray-500" data-element-id="el-18"></i>
+                        </button>
+                    </div>
+                </div>
+                <button type="submit" class="w-full flex justify-center py-2 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-purple-600 hover:bg-purple-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-purple-500" data-element-id="el-19">
+                    Sign In
+                </button>
+            </form>
+            <form id="registerForm" class="space-y-4 hidden" data-element-id="el-20">
+                <div data-element-id="el-21">
+                    <label for="registerName" class="block text-sm font-medium text-gray-700" data-element-id="el-22">Name</label>
+                    <input type="text" id="registerName" name="name" required="" class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md text-sm shadow-sm placeholder-gray-400 focus:outline-none focus:border-pink-500 focus:ring-1 focus:ring-pink-500" placeholder="John Doe" data-element-id="el-23">
+                </div>
+                <div data-element-id="el-24">
+                    <label for="registerEmail" class="block text-sm font-medium text-gray-700" data-element-id="el-25">Email</label>
+                    <input type="email" id="registerEmail" name="email" required="" class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md text-sm shadow-sm placeholder-gray-400 focus:outline-none focus:border-pink-500 focus:ring-1 focus:ring-pink-500" placeholder="you@example.com" data-element-id="el-26">
+                </div>
+                <div data-element-id="el-27">
+                    <label for="registerPassword" class="block text-sm font-medium text-gray-700" data-element-id="el-28">Password</label>
+                    <div class="relative" data-element-id="el-29">
+                        <input type="password" id="registerPassword" name="password" required="" minlength="8" class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md text-sm shadow-sm placeholder-gray-400 focus:outline-none focus:border-pink-500 focus:ring-1 focus:ring-pink-500" placeholder="********" data-element-id="el-30">
+                        <button type="button" class="absolute inset-y-0 right-0 pr-3 flex items-center text-sm leading-5" onclick="togglePasswordVisibility('registerPassword', 'registerPasswordToggle')" data-element-id="el-31">
+                            <i id="registerPasswordToggle" class="fas fa-eye text-gray-500" data-element-id="el-32"></i>
+                        </button>
+                    </div>
+                </div>
+                <div data-element-id="el-33">
+                    <label for="confirmPassword" class="block text-sm font-medium text-gray-700" data-element-id="el-34">Confirm Password</label>
+                    <div class="relative" data-element-id="el-35">
+                        <input type="password" id="confirmPassword" name="confirmPassword" required="" minlength="8" class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md text-sm shadow-sm placeholder-gray-400 focus:outline-none focus:border-pink-500 focus:ring-1 focus:ring-pink-500" placeholder="********" data-element-id="el-36">
+                        <button type="button" class="absolute inset-y-0 right-0 pr-3 flex items-center text-sm leading-5" onclick="togglePasswordVisibility('confirmPassword', 'confirmPasswordToggle')" data-element-id="el-37">
+                            <i id="confirmPasswordToggle" class="fas fa-eye text-gray-500" data-element-id="el-38"></i>
+                        </button>
+                    </div>
+                </div>
+                <button type="submit" class="w-full flex justify-center py-2 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-pink-600 hover:bg-pink-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-pink-500" data-element-id="el-39">
+                    Register
+                </button>
+            </form>
+        </div>
+    </div>
+    <script data-element-id="el-40">
+        const loginBtn = document.getElementById('loginBtn');
+        const registerBtn = document.getElementById('registerBtn');
+        const loginForm = document.getElementById('loginForm');
+        const registerForm = document.getElementById('registerForm');
+
+        loginBtn.addEventListener('click', () => {
+            loginForm.classList.remove('hidden');
+            registerForm.classList.add('hidden');
+            loginBtn.classList.add('bg-purple-600', 'hover:bg-purple-500');
+            loginBtn.classList.remove('bg-gray-200', 'text-gray-700');
+            registerBtn.classList.add('bg-gray-200', 'text-gray-700');
+            registerBtn.classList.remove('bg-pink-600', 'hover:bg-pink-500');
+        });
+
+        registerBtn.addEventListener('click', () => {
+            registerForm.classList.remove('hidden');
+            loginForm.classList.add('hidden');
+            registerBtn.classList.add('bg-pink-600', 'hover:bg-pink-500');
+            registerBtn.classList.remove('bg-gray-200', 'text-gray-700');
+            loginBtn.classList.add('bg-gray-200', 'text-gray-700');
+            loginBtn.classList.remove('bg-purple-600', 'hover:bg-purple-500');
+        });
+
+        function togglePasswordVisibility(inputId, toggleId) {
+            const input = document.getElementById(inputId);
+            const toggle = document.getElementById(toggleId);
+            if (input.type === 'password') {
+                input.type = 'text';
+                toggle.classList.remove('fa-eye');
+                toggle.classList.add('fa-eye-slash');
+            } else {
+                input.type = 'password';
+                toggle.classList.remove('fa-eye-slash');
+                toggle.classList.add('fa-eye');
+            }
+        }
+
+        loginForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            // Add login logic here
+        });
+
+        registerForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            // Add registration logic here
+        });
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet" data-element-id="el-41">
+</div>
+  </div>
+</body>
+</html>
